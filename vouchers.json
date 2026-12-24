@@ -3,6 +3,11 @@
         {
             "hash": "$2y$11$7EY/7gbrUBxuw/6VEmZnk.z7CFy5hqSRVOZWiUtyjwR9sfUMuljSe",
             "percent": 10
+        },
+        {
+            "hash": "$2y$11$wHBsvltmuh28WCTwcvuA3eG2pVrcaMorjAeloVJ9Dh2jz85050YvO",
+            "percent": 1,
+            "until": "2026-12-24"
         }
     ]
 }
